@@ -7,7 +7,7 @@ from API.login import auth_bp
 from API.employee import employee_bp
 
 app = Flask(__name__)
-
+# Migration -- applied 
 app.config['SQLALCHEMY_DATABASE_URI'] = "mysql+pymysql://root:Adit%401234@localhost:3306/jaya"
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
